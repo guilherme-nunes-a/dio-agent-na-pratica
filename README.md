@@ -74,24 +74,24 @@ Objetivo: [tirar uma ideia do papel].
 
 ## Minha entrega
 
-Edite este README pelo lápis, role até aqui e cole (Ctrl+V) um print de cada passo, sem dados pessoais.
-
 ### Configure
 
-_Cole o print do DIO Agent se apresentando._
+![DIO Agent se apresentando](01-configure.jpg)
 
 ### Estudar
 
-_Cole o print da explicação._
+![Explicação de modelagem dimensional (esquema estrela) no Power BI](02-estudar.jpg)
 
 ### Praticar
 
-_Cole o print da dica que destravou você._
+![Dica para destravar o desafio da soma de 1 até N](03-praticar.jpg)
 
 ### Planejar
 
-_Cole o print do seu plano de estudos._
+![Plano de estudos de 6 semanas para a Formação Power BI Analyst](04-planejar.jpg)
 
 ### Como foi para você
 
-_Conte em poucas linhas como foi usar o DIO Agent pela primeira vez._
+Foi bem simples baixar e instalar o que eu precisava e entender os conceitos de harness e agent. Entendi que o agente pode nos auxiliar de forma segura, como uma assessoria de fato: em vez de dar a resposta direta, ele ajuda a formar um pensamento crítico. As respostas do agente foram realmente baseadas no que a DIO nos deu como premissa, e ele já está sendo muito útil.
+
+Adaptações: usei o Google Antigravity com o modelo Gemini. No passo Estudar, troquei o conceito do exemplo por modelagem dimensional (esquema estrela) no Power BI, e no Planejar usei a minha Formação Power BI Analyst — o agente pediu a lista de módulos, que copiei da página da trilha.
