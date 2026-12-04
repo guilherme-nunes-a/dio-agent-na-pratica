@@ -90,6 +90,10 @@ Objetivo: [tirar uma ideia do papel].
 
 ![Plano de estudos de 6 semanas para a Formação Power BI Analyst](04-planejar.jpg)
 
+### Personalizar (extra)
+
+Criei uma skill nova para o DIO Agent: **Aprender com o próprio trabalho**. Ela ajuda quem vem de uma área de negócio a aprender dados resolvendo um problema real do trabalho, com dados fictícios, e a transformar o projeto em uma apresentação para a equipe e em portfólio. A skill, o passo a passo para instalar e o prompt de teste estão em [`personalizacao/`](personalizacao/README.md).
+
 ### Como foi para você
 
 Foi bem simples baixar e instalar o que eu precisava e entender os conceitos de harness e agent. Entendi que o agente pode nos auxiliar de forma segura, como uma assessoria de fato: em vez de dar a resposta direta, ele ajuda a formar um pensamento crítico. As respostas do agente foram realmente baseadas no que a DIO nos deu como premissa, e ele já está sendo muito útil.
