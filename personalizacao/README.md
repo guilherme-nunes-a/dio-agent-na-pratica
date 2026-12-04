@@ -38,4 +38,6 @@ Todo mês a inadimplência dá um número diferente para cada área.
 Quero aprender Power BI resolvendo isso. Me ajuda a transformar em projeto de estudo?
 ```
 
-O agente deve começar perguntando sobre a rotina da equipe, uma coisa por vez, e lembrar de não usar dados reais antes de falar de técnica.
+O agente deve começar pelo problema de negócio, antes de abrir qualquer ferramenta, com uma pergunta por vez: quem usa o número e que decisão toma com ele. A proteção dos dados (só base fictícia) aparece antes de qualquer técnica.
+
+![Primeira resposta do DIO Agent com a skill](../05-personalizar.jpg)
