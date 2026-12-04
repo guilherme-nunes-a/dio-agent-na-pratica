@@ -76,28 +76,36 @@ Objetivo: [tirar uma ideia do papel].
 
 ### Configure
 
-![DIO Agent se apresentando](01-configure.jpg)
+![Primeira conversa: o DIO Agent se apresenta e pergunta o que estou estudando](01-configure.jpg)
 
 ### Estudar
 
-![Explicação de modelagem dimensional (esquema estrela) no Power BI](02-estudar.jpg)
+![Explicação do esquema estrela no Power BI com o exemplo de uma planilha de vendas](02-estudar.jpg)
 
 ### Praticar
 
-![Dica para destravar o desafio da soma de 1 até N](03-praticar.jpg)
+![O agente aponta a linha do erro no desafio da soma de 1 até N e devolve uma pergunta](03-praticar.jpg)
 
 ### Planejar
 
-![Plano de estudos de 6 semanas para a Formação Power BI Analyst](04-planejar.jpg)
+![Plano de estudos para a Formação Power BI Analyst, com 2 horas por dia](04-planejar.jpg)
 
 ### Personalizar (extra)
 
-Quis ir um pouco além do desafio e deixar o agente mais útil para a minha rotina. Criei uma skill nova, a **Aprender com o próprio trabalho**. Ela parte de um problema do trabalho (no meu teste, a inadimplência que dava um número diferente em cada área) e vai montando o estudo em cima dele. Contei como fiz e como instalar em [`personalizacao/`](personalizacao/README.md).
+Quis ir um pouco além do desafio e deixar o agente mais útil para a minha rotina. Criei uma skill nova, a **Aprender com o próprio trabalho**. Ela parte de um problema do trabalho (no meu teste, a inadimplência que cada área fechava com um número diferente) e vai montando o estudo em cima dele. Contei como fiz e como instalar em [`personalizacao/`](personalizacao/README.md).
 
 ![Primeira resposta do DIO Agent usando a skill Aprender com o próprio trabalho](05-personalizar.jpg)
 
 ### Como foi para você
 
-Foi bem simples baixar e instalar o que eu precisava e entender os conceitos de harness e agent. Entendi que o agente pode nos auxiliar de forma segura, como uma assessoria de fato: em vez de dar a resposta direta, ele ajuda a formar um pensamento crítico. As respostas do agente foram realmente baseadas no que a DIO nos deu como premissa, e ele já está sendo muito útil.
+Comecei sem saber direito o que era um harness. Instalei o Google Antigravity, usei o Gemini, abri a pasta do DIO Agent e mandei um oi. Ele se apresentou como mentor e já quis saber qual desafio eu estava fazendo e o que eu sabia do assunto. Foi simples de instalar, e deu para entender na prática a diferença entre o harness, que é o programa, e o agente, que são as instruções que ele segue.
 
-Adaptações: usei o Google Antigravity com o modelo Gemini. No passo Estudar, troquei o conceito do exemplo por modelagem dimensional (esquema estrela) no Power BI, e no Planejar usei a minha Formação Power BI Analyst. O agente pediu a lista de módulos, que copiei da página da trilha.
+No Estudar, troquei o exemplo por uma dúvida que eu tinha de verdade: o esquema estrela no Power BI. O exemplo da planilha de vendas, com o nome do cliente se repetindo 50 vezes, foi o que me fez entender por que separar fato e dimensão.
+
+No Praticar, colei o código do jeito que estava no editor. Ele não me deu a correção: mostrou a linha do problema, simulou as voltas do laço e me devolveu uma pergunta. Tive que pensar no erro em vez de copiar a resposta.
+
+No Planejar, contei o meu prazo e quanto tempo tenho por dia. Ele mesmo abriu a página da Formação Power BI Analyst na DIO para ver os módulos e montou um cronograma de 6 a 7 semanas, já contando os feriados de fim de ano.
+
+Depois quis ir além e criei uma skill para usar o agente no meu dia a dia, partindo de um problema do trabalho. Contei como fiz em [`personalizacao/`](personalizacao/README.md).
+
+O que levo disso: o agente funciona como uma assessoria de verdade. Ele ajuda a pensar em vez de entregar tudo pronto, e as respostas seguiram o que a DIO propõe para o desafio.

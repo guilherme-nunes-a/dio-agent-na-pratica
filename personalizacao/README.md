@@ -35,11 +35,9 @@ Foi esse o caminho que segui no meu projeto de BI sobre a carteira de clientes d
 ## O teste que eu fiz
 
 ```
-Trabalho no atendimento ao cliente de uma incorporadora.
-Todo mês a inadimplência dá um número diferente para cada área.
-Quero aprender Power BI resolvendo isso. Me ajuda a transformar em projeto de estudo?
+Trabalhei anos no atendimento de uma incorporadora e todo fechamento era a mesma coisa: cada área chegava com um número diferente de inadimplência. Queria aprender Power BI resolvendo isso. Por onde eu começo?
 ```
 
-Na primeira resposta, ele quis entender o problema antes de falar de Power BI, e fez uma pergunta só:
+Na primeira resposta, ele organizou o caminho em passos curtos, lembrou que dado real não entra no projeto e terminou com uma pergunta só, sobre quem usava aquele número no fechamento:
 
 ![Primeira resposta do DIO Agent usando a skill](../05-personalizar.jpg)
