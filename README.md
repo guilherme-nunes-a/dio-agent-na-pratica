@@ -92,12 +92,12 @@ Objetivo: [tirar uma ideia do papel].
 
 ### Personalizar (extra)
 
-Criei uma skill nova para o DIO Agent: **Aprender com o próprio trabalho**. Ela ajuda quem vem de uma área de negócio a aprender dados resolvendo um problema real do trabalho, com dados fictícios, e a transformar o projeto em uma apresentação para a equipe e em portfólio. A skill, o passo a passo para instalar e o prompt de teste estão em [`personalizacao/`](personalizacao/README.md).
+Quis ir um pouco além do desafio e deixar o agente mais útil para a minha rotina. Criei uma skill nova, a **Aprender com o próprio trabalho**. Ela parte de um problema do trabalho (no meu teste, a inadimplência que dava um número diferente em cada área) e vai montando o estudo em cima dele. Contei como fiz e como instalar em [`personalizacao/`](personalizacao/README.md).
 
-![DIO Agent usando a skill Aprender com o próprio trabalho: começa pelo problema de negócio, uma pergunta por vez](05-personalizar.jpg)
+![Primeira resposta do DIO Agent usando a skill Aprender com o próprio trabalho](05-personalizar.jpg)
 
 ### Como foi para você
 
 Foi bem simples baixar e instalar o que eu precisava e entender os conceitos de harness e agent. Entendi que o agente pode nos auxiliar de forma segura, como uma assessoria de fato: em vez de dar a resposta direta, ele ajuda a formar um pensamento crítico. As respostas do agente foram realmente baseadas no que a DIO nos deu como premissa, e ele já está sendo muito útil.
 
-Adaptações: usei o Google Antigravity com o modelo Gemini. No passo Estudar, troquei o conceito do exemplo por modelagem dimensional (esquema estrela) no Power BI, e no Planejar usei a minha Formação Power BI Analyst — o agente pediu a lista de módulos, que copiei da página da trilha.
+Adaptações: usei o Google Antigravity com o modelo Gemini. No passo Estudar, troquei o conceito do exemplo por modelagem dimensional (esquema estrela) no Power BI, e no Planejar usei a minha Formação Power BI Analyst. O agente pediu a lista de módulos, que copiei da página da trilha.
